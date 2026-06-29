@@ -1,0 +1,61 @@
+<% layout('/layouts/boilerplate') -%>
+
+<div class="air-auth-page">
+
+    <div class="air-auth-container">
+
+        <div class="air-auth-card">
+
+            <div class="air-auth-header">
+                <h1>Create Account</h1>
+                <p>Join Airbnb and start your journey.</p>
+            </div>
+
+            <form action="/users/signup" method="POST" class="needs-validation" novalidate>
+
+                <div class="air-form-group">
+                    <label>Username</label>
+                    <input
+                        type="text"
+                        name="username"
+                        placeholder="Enter username"
+                        required
+                    >
+                </div>
+
+                <div class="air-form-group">
+                    <label>Email</label>
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter email"
+                        required
+                    >
+                </div>
+
+                <div class="air-form-group">
+                    <label>Password</label>
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Create password"
+                        required
+                    >
+                </div>
+
+                <button class="air-auth-btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <div class="air-auth-footer">
+                Already have an account?
+                <a href="/users/login">Login</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

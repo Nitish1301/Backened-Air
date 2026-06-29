@@ -1,0 +1,540 @@
+
+body{
+    font-family: sans-serif;
+}
+.fa-compass{
+  font-size: 1.5rem;
+  color: #ff385c;
+}
+.footer-bottom a{
+    color: #6c757d;
+}
+
+.footer-bottom a:hover{
+    color: black;
+}
+
+.footer-bottom i{
+    font-size: 1.1rem;
+}
+
+
+/* Listing Container */
+
+.listing-container{
+      padding-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+/* Card */
+
+.listing-card{
+    border: none !important;
+    border-radius: 1rem !important;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.listing-card:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+/* Image */
+
+.listing-img{
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+/* Card Body */
+
+.card-body{
+    padding: 1rem !important;
+   
+}
+
+/* Description */
+
+.card-text{
+    color: #222222;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Price */
+
+.listing-price{
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #222222;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+    .listing-img{
+        height: 15rem;
+    }
+}
+
+.form-card{
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-header{
+    letter-spacing: 1px;
+}
+
+.form-control{
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.form-control:focus{
+    box-shadow: 0 0 10px rgba(13,110,253,0.25);
+}
+
+.btn-dark{
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.btn-dark:hover{
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+
+.edit-card{
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.card-header{
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.form-control{
+    border-radius:10px;
+    padding:12px;
+}
+
+.form-control:focus{
+    box-shadow:0 0 10px rgba(255,193,7,0.35);
+    border-color:#ffc107;
+}
+
+.input-group-text{
+    border-radius:10px 0 0 10px;
+}
+
+.btn{
+    border-radius:10px;
+    padding:12px;
+    font-weight:600;
+}
+
+.btn-warning:hover,
+.btn-secondary:hover{
+    transform:translateY(-2px);
+    transition:0.3s;
+}
+
+.card{
+    margin-top:40px;
+}
+
+
+/* SHOW PAGE */
+
+.show-page-container{
+    margin-top: 40px;
+}
+
+.show-listing-card{
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.show-listing-image{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.show-listing-body{
+    padding: 30px;
+}
+
+.show-listing-title{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.show-listing-description{
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.show-listing-info{
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0;
+}
+
+.show-listing-info p{
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.show-listing-info span{
+    font-weight: 600;
+}
+
+.show-btn-group{
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.show-edit-btn{
+    text-decoration: none;
+    background-color: #ffc107;
+    color: black;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.show-edit-btn:hover{
+    background-color: #e0a800;
+}
+
+.show-delete-btn{
+    border: none;
+    background-color: #dc3545;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.show-delete-btn:hover{
+    background-color: #bb2d3b;
+}
+/* ===========================
+   REVIEW FORM
+=========================== */
+
+.review-container{
+    margin-top:50px;
+    margin-bottom:60px;
+}
+
+.review-form-card{
+    background:white;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.review-title{
+    font-size:2rem;
+    font-weight:700;
+    margin-bottom:25px;
+    color:#222;
+}
+
+.review-form-card textarea{
+    resize:none;
+    border-radius:14px;
+    padding:15px;
+}
+
+.review-form-card select{
+    border-radius:14px;
+    padding:12px;
+}
+
+.review-btn{
+    width:100%;
+    border:none;
+    background:#ff385c;
+    color:white;
+    padding:14px;
+    border-radius:14px;
+    font-weight:600;
+    font-size:1rem;
+    transition:0.3s;
+}
+
+.review-btn:hover{
+    background:#e61e4d;
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   REVIEW LIST
+=========================== */
+
+.reviews-section{
+    margin-top:40px;
+    margin-bottom:80px;
+}
+
+.reviews-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.reviews-top h2{
+    font-size:2rem;
+    font-weight:700;
+    margin:0;
+}
+
+.reviews-top span{
+    color:#717171;
+    font-weight:600;
+}
+
+.reviews-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(450px,1fr));
+    gap:30px;
+}
+
+.review-card{
+    background:white;
+    border-radius:24px;
+    padding:25px;
+    border:1px solid #ececec;
+    transition:0.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.review-user-section{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.review-avatar{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#ffe8ed;
+    color:#ff385c;
+    font-size:1.4rem;
+    font-weight:700;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.review-username{
+    margin:0;
+    font-weight:700;
+}
+
+.review-date{
+    margin:0;
+    color:#717171;
+    font-size:0.9rem;
+}
+
+.review-stars{
+    margin-bottom:12px;
+    font-size:1rem;
+}
+
+.review-text{
+    margin:0;
+    line-height:1.8;
+    color:#444;
+}
+
+.no-review-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    color:#777;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .reviews-grid{
+        grid-template-columns:1fr;
+    }
+
+    .reviews-top{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .review-form-card{
+        padding:20px;
+    }
+}
+.delete-review-form{
+    margin-top: 12px;
+}
+
+.delete-review-btn{
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.delete-review-btn:hover{
+    background-color: #bb2d3b;
+}
+
+/* ==========================
+   AIRBNB AUTH PAGE
+========================== */
+
+.air-auth-page{
+    min-height:100vh;
+    background:#f7f7f7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.air-auth-container{
+    width:100%;
+    max-width:1200px;
+    display:flex;
+    justify-content:center;
+}
+
+.air-auth-card{
+    width:100%;
+    max-width:480px;
+    background:#ffffff;
+    border-radius:24px;
+    padding:40px;
+    box-shadow:0 10px 40px rgba(0,0,0,.08);
+    border:1px solid #ebebeb;
+}
+
+.air-auth-header{
+    margin-bottom:30px;
+}
+
+.air-auth-header h1{
+    font-size:2rem;
+    font-weight:700;
+    color:#222;
+    margin-bottom:8px;
+}
+
+.air-auth-header p{
+    color:#717171;
+    margin:0;
+}
+
+.air-form-group{
+    margin-bottom:20px;
+}
+
+.air-form-group label{
+    display:block;
+    margin-bottom:8px;
+    color:#222;
+    font-weight:600;
+}
+
+.air-form-group input{
+    width:100%;
+    padding:14px 16px;
+    border:1px solid #dddddd;
+    border-radius:14px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.air-form-group input:focus{
+    border-color:#ff385c;
+    box-shadow:0 0 0 4px rgba(255,56,92,.15);
+}
+
+.air-auth-btn{
+    width:100%;
+    border:none;
+    border-radius:14px;
+    background:#ff385c;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    padding:14px;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:10px;
+}
+
+.air-auth-btn:hover{
+    background:#e61e4d;
+}
+
+.air-auth-footer{
+    text-align:center;
+    margin-top:25px;
+    color:#717171;
+}
+
+.air-auth-footer a{
+    color:#ff385c;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.air-auth-footer a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:768px){
+
+    .air-auth-card{
+        padding:25px;
+    }
+
+    .air-auth-header h1{
+        font-size:1.8rem;
+    }
+
+}

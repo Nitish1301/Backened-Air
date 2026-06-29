@@ -1,0 +1,51 @@
+<% layout('/layouts/boilerplate') -%>
+
+<div class="air-auth-page">
+
+    <div class="air-auth-container">
+
+        <div class="air-auth-card">
+
+            <div class="air-auth-header">
+                <h1>Welcome Back</h1>
+                <p>Login to continue exploring amazing places.</p>
+            </div>
+
+            <form action="/users/login" method="POST">
+
+                <div class="air-form-group">
+                    <label>Username</label>
+                    <input
+                        type="text"
+                        name="username"
+                        placeholder="Enter your username"
+                        required
+                    >
+                </div>
+
+                <div class="air-form-group">
+                    <label>Password</label>
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <button class="air-auth-btn">
+                    Login
+                </button>
+
+            </form>
+
+            <div class="air-auth-footer">
+                Don't have an account?
+                <a href="/users/signup">Sign Up</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
